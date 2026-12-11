@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mmat16890620-bit.github.io/bon-portfolio/sitemap.xml
